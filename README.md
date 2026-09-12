@@ -1,7 +1,8 @@
 # Todo App
 
-A simple and responsive Todo application built with React.
-The app allows users to manage their daily tasks through a clean and easy-to-use interface.
+A simple and responsive Todo application built using **HTML, CSS, and JavaScript**.
+
+The application allows users to add, complete, and delete tasks through a simple and interactive interface.
 
 ## 🚀 Live Demo
 
@@ -12,72 +13,56 @@ The app allows users to manage their daily tasks through a clean and easy-to-use
 * Add new tasks
 * Mark tasks as completed
 * Delete tasks
-* Simple and responsive user interface
-* Easy task management
+* Interactive user interface
+* Responsive design
+* Simple and clean layout
 
 ## 🛠️ Technologies Used
 
-* React
-* JavaScript
 * HTML5
 * CSS3
-* Vite
+* JavaScript
 
 ## 📂 Project Structure
 
 ```text
 Todo-app/
-├── public/
-├── src/
-│   ├── assets/
-│   ├── App.jsx
-│   ├── main.jsx
-│   └── ...
+│
 ├── index.html
-├── package.json
-└── vite.config.js
+├── style.css
+├── script.js
+└── images/
 ```
 
-## ⚙️ Installation
+## 💻 How to Run
 
-Clone the repository:
+1. Clone the repository:
 
 ```bash
 git clone https://github.com/as-0607/Todo-app.git
 ```
 
-Navigate to the project:
+2. Open the project folder.
 
-```bash
-cd Todo-app
-```
+3. Open `index.html` in your browser.
 
-Install dependencies:
-
-```bash
-npm install
-```
-
-Start the development server:
-
-```bash
-npm run dev
-```
-
-Then open the local development URL shown in your terminal.
+No installation or additional dependencies are required.
 
 ## 🎯 Purpose
 
-This project was created to practice building a simple interactive application with React and to improve understanding of components, state management, and user interactions.
+This project was created to practice:
 
-## 📱 Live Project
+* HTML structure
+* CSS styling
+* Responsive web design
+* JavaScript DOM manipulation
+* Event handling
+* Building interactive web pages
 
-The project is deployed using GitHub Pages:
+## 🌐 Live Website
 
-https://as-0607.github.io/Todo-app/
+[Todo App](https://as-0607.github.io/Todo-app/)
 
-```
+## 📄 License
 
-If you want, I can also make it **match your actual Todo App exactly** if you send me a screenshot of the current UI or the project files.
-
-```
+This project was created for educational purposes.
