@@ -31,7 +31,6 @@ Todo-app/
 ├── index.html
 ├── style.css
 ├── script.js
-└── images/
 ```
 
 ## 💻 How to Run
