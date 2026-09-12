@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Focus Todo List</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="todo-card" aria-labelledby="page-title">
+        <header class="hero">
+          <div>
+            <p class="eyebrow">YOUR DAILY PLAN</p>
+            <h1 id="page-title">Focus list</h1>
+            <p class="today" id="today"></p>
+          </div>
+          <div class="progress-ring" aria-label="Task completion progress">
+            <span id="progress-value">0%</span>
+          </div>
+        </header>
+
+        <form class="add-form" id="add-form">
+          <label class="sr-only" for="task-input">New task</label>
+          <input
+            id="task-input"
+            type="text"
+            maxlength="120"
+            placeholder="What needs your attention?"
+            autocomplete="off"
+            required
+          />
+          <button class="add-button" type="submit">
+            <span aria-hidden="true">+</span> Add task
+          </button>
+        </form>
+
+        <div class="list-toolbar">
+          <p id="task-summary" aria-live="polite">No tasks yet</p>
+          <button id="clear-completed" class="text-button" type="button" hidden>
+            Clear completed
+          </button>
+        </div>
+
+        <ul class="task-list" id="task-list" aria-label="Tasks"></ul>
+
+        <template id="task-template">
+          <li class="task">
+            <input class="task-toggle" type="checkbox" />
+            <span class="task-name"></span>
+            <button class="delete-button" type="button">
+              <span aria-hidden="true">&times;</span>
+              <span class="sr-only">Delete task</span>
+            </button>
+          </li>
+        </template>
+
+        <div class="empty-state" id="empty-state">
+          <div class="empty-icon" aria-hidden="true">&check;</div>
+          <h2>Your slate is clear</h2>
+          <p>Add a task above to start making progress.</p>
+        </div>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
